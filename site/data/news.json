@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-11-28T07:49:29.893924+00:00",
+ "updated_at": "2026-11-28T20:02:14.161630+00:00",
  "items": [
+  {
+   "id": "architecture-5991c895a760",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "Agentic disruption recovery for airlines on Azure",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-disruption-recovery-for-airlines-on-azure/ba-p/4577378",
+   "published": "2026-11-27T14:44:17+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 5,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Agentic airline disruption recovery: read-only agents, coded policy, human approval",
+   "summary": "ARROW is a reference design for an airline's disruption recovery, where an orchestrator in Microsoft Foundry Agent Service coordinates domain agents that only read airline systems. Code builds, prices and checks each recovery plan against traffic-light rules, and a separate executor is the only component that writes, with duty managers approving major decisions. The design was tested in a development environment with sample systems, not live.",
+   "architecture_impact": "Separate read-only agent identities from a single write path, and keep policy and limits in code rather than prompts so that every action is checkable and auditable. Human approval is required for plans above set thresholds, and a system refuses changes whose data moved on since approval. Check the source for the exact limits and the evidence behind the timings before relying on them.",
+   "status": "guidance",
+   "recommended_action": "evaluate",
+   "services": [
+    "Azure Service Bus",
+    "Microsoft Foundry Agent Service",
+    "Application Insights",
+    "Microsoft Entra Agent ID"
+   ],
+   "pillars": [
+    "security",
+    "reliability",
+    "operations"
+   ]
+  },
   {
    "id": "architecture-bb56c3fed4b2",
    "source": "architecture",
