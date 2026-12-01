@@ -3769,5 +3769,50 @@
   "architecture_relevance": 5,
   "reason": "A detailed, reusable agentic pattern for an airline scenario, with concrete trade-offs on read-only agents, coded policy and human approval, but it is industry-specific and not yet run live.",
   "assessed_at": "2026-11-28T20:02:14.161630+00:00"
+ },
+ "updates-33013eaf3c92": {
+  "hash": "c0c4899677c9267450cdf14dadd539780466fd5b",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 4,
+  "reason": "A notable preview of backup immutability for PostgreSQL that affects data protection design but is limited to one database service and still in preview.",
+  "assessed_at": "2026-12-01T02:03:14.530947+00:00"
+ },
+ "updates-ddfc2ffe5730": {
+  "hash": "e62636232b12633f611b9598420e8bf0b5a96399",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 4,
+  "architecture_relevance": 4,
+  "reason": "A generally available increase to four geo-replicas in Hyperscale opens a real new option for disaster recovery and regional read scale-out in a widely used database service.",
+  "assessed_at": "2026-12-01T02:03:14.530947+00:00"
+ },
+ "updates-33e4624829a7": {
+  "hash": "29ebaf3c5e179bf5021a0253a6cc6eca632bea81",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 2,
+  "reason": "Pre-upgrade validation tooling for a MySQL major version upgrade is useful operationally but is a narrow operational detail with little design consequence.",
+  "assessed_at": "2026-12-01T02:03:14.530947+00:00"
+ },
+ "updates-759714d99e0f": {
+  "hash": "b7eee46802d28c3cf1fa0b5b5a41e8a84c00eede",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 4,
+  "reason": "A notable preview adding dedicated IPv6 storage endpoints across all public regions, which affects networking design, though it is still in preview.",
+  "assessed_at": "2026-12-01T02:03:14.530947+00:00"
+ },
+ "updates-a38285b445ad": {
+  "hash": "3cf436aa07afa5a276674afd02a6cfcd210be868",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 2,
+  "architecture_relevance": 1,
+  "reason": "A regional availability expansion for Azure File Sync with no change to design or capabilities.",
+  "assessed_at": "2026-12-01T02:03:14.530947+00:00"
  }
 }

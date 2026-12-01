@@ -1,6 +1,37 @@
 {
- "updated_at": "2026-11-30T08:22:38.235631+00:00",
+ "updated_at": "2026-12-01T02:03:14.530947+00:00",
  "items": [
+  {
+   "id": "updates-ddfc2ffe5730",
+   "source": "updates",
+   "source_name": "Azure Updates",
+   "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+   "link": "https://azure.microsoft.com/updates?id=582195",
+   "published": "2026-11-30T21:03:47+00:00",
+   "categories": [
+    "Launched",
+    "Databases",
+    "Hybrid + multicloud",
+    "Azure SQL Database",
+    "Feature"
+   ],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 4,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Azure SQL Database Hyperscale now supports up to four geo-replicas (GA)",
+   "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas, now generally available. The change gives teams more room to spread database replicas across regions for disaster recovery, regional scale-out and migration.",
+   "architecture_impact": "Architects can now design multi-region Hyperscale topologies with up to four replicas, trading extra replica cost and replication management against recovery and read-locality goals. Check the source for replica placement rules, failover behaviour and cost details, which the item does not state.",
+   "status": "ga",
+   "recommended_action": "adopt",
+   "services": [
+    "Azure SQL Database"
+   ],
+   "pillars": [
+    "reliability",
+    "performance"
+   ]
+  },
   {
    "id": "architecture-165bc3ea6171",
    "source": "architecture",
