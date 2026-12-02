@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T02:03:14.530947+00:00",
+ "updated_at": "2026-12-02T02:30:25.329862+00:00",
  "items": [
   {
    "id": "updates-ddfc2ffe5730",
@@ -30,6 +30,140 @@
    "pillars": [
     "reliability",
     "performance"
+   ]
+  },
+  {
+   "id": "architecture-60fb7b77dc1a",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "Enterprise GitHub Governance & Agentic Development Reference Architecture and Workshop",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/enterprise-github-governance-agentic-development-reference/ba-p/4575986",
+   "published": "2026-11-30T20:31:38+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 5,
+   "architecture_relevance": 5,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Reference architecture for governing AI agents in GitHub delivery pipelines",
+   "summary": "Describes an enterprise GitHub governance model for agentic development, following a fictional payments service from issue through an AI-assisted branch, protected merge, trusted build and production deployment. It proposes three independent gates (change acceptance, artifact creation, production authorization) tied together by an evidence chain.",
+   "architecture_impact": "Architects should treat agents as bounded non-human actors with no inherited developer authority, separate the merge, build and production approvals, and use short-lived OIDC workload identity federation instead of stored cloud credentials. Workflow files, Actions, runners and tokens become part of the security boundary; some features cited are plan-dependent or in preview and need checking at the source.",
+   "status": "guidance",
+   "recommended_action": "adopt",
+   "services": [
+    "GitHub Actions",
+    "Microsoft Entra ID",
+    "Azure"
+   ],
+   "pillars": [
+    "security",
+    "operations"
+   ]
+  },
+  {
+   "id": "architecture-e8a47f602485",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "Autonomy is a permission, not a prompt",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/autonomy-is-a-permission-not-a-prompt/ba-p/4577802",
+   "published": "2026-11-30T20:20:31+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 5,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Multi-agent trade-finance examination design inside a regulated boundary",
+   "summary": "Proposes five Microsoft Foundry agents for documentary credit examination, with a deterministic Durable Functions workflow holding case state and legal clocks. Agents draft and cross-check while examiners, the Sharia board and Compliance keep every regulated decision, enforced through agent identities, API Management tool limits and human signing keys.",
+   "architecture_impact": "Autonomy is modelled as enforced permissions per agent identity and tool, not as prompt instructions, and decision signatures are verified by downstream systems against the covered evidence. Results are prototype-only on synthetic data and the design objectives are illustrative, so validate controls against the specific regulator's requirements.",
+   "status": "guidance",
+   "recommended_action": "evaluate",
+   "services": [
+    "Microsoft Foundry",
+    "Azure Durable Functions",
+    "Azure API Management"
+   ],
+   "pillars": [
+    "security",
+    "reliability"
+   ]
+  },
+  {
+   "id": "architecture-31c536ed2562",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "From Inbox to Event Stream: Scalable Email Processing Pipeline with Microsoft Graph and Azure",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-inbox-to-event-stream-scalable-email-processing-pipeline/ba-p/4576577",
+   "published": "2026-11-30T20:14:47+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 5,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Event-driven email processing with Graph notifications and Event Hubs",
+   "summary": "Shows how Microsoft Graph change notifications for shared mailboxes can feed Azure Event Hubs and Container Apps consumers, so full message content is retrieved only when the business decision needs it. The design separates notification from retrieval and buffers bursts before Graph calls.",
+   "architecture_impact": "Event Hubs decouples arrival bursts from Graph call rates, and throttling is designed in via per-mailbox concurrency limits, idempotent processing and Retry-After handling. Rich notifications cannot include Body or UniqueBody, so retrieval remains part of the flow where content drives decisions.",
+   "status": "guidance",
+   "recommended_action": "adopt",
+   "services": [
+    "Microsoft Graph",
+    "Azure Event Hubs",
+    "Azure Container Apps"
+   ],
+   "pillars": [
+    "reliability",
+    "performance",
+    "security"
+   ]
+  },
+  {
+   "id": "architecture-f890acd8539b",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "Agents exchange, people negotiate: A pattern for AI agents at commercial trust boundaries",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agents-exchange-people-negotiate-a-pattern-for-ai-agents-at/ba-p/4576325",
+   "published": "2026-11-30T13:49:08+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 5,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Pattern for agent exchanges across commercial trust boundaries",
+   "summary": "Proposes a deterministic, A2A-compatible exchange service at the company boundary so external agents never reach a language model, with sealed submissions, isolated partner views and a timed close. Internal AI analyses submissions after the deadline while people keep commercial decisions.",
+   "architecture_impact": "Keep the external interface deterministic and low-privilege, enforce confidentiality through isolated partner views and sealed submissions, and gate outbound messages in code rather than model behaviour. The evidence comes from a simulated reference implementation with synthetic data, so validate against your own tender and legal rules.",
+   "status": "guidance",
+   "recommended_action": "evaluate",
+   "services": [
+    "Azure",
+    "Microsoft Foundry"
+   ],
+   "pillars": [
+    "security",
+    "reliability"
+   ]
+  },
+  {
+   "id": "architecture-b46d836f96f9",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "Swap the agent, keep the decision",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/swap-the-agent-keep-the-decision/ba-p/4577674",
+   "published": "2026-11-30T13:16:39+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 5,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Contract-driven pattern to keep business logic when agents are replaced",
+   "summary": "Introduces Contract-Driven Agentic Architecture, where a versioned capability contract rather than the agent is the unit of design and replacement. Rules, process state, decision history and evaluation sit outside the agent so any conforming implementation can be swapped in.",
+   "architecture_impact": "Architects should move rules, approvals and evidence out of prompts and agent threads into a process layer keyed by contract version, and keep agent identities from writing directly to systems of record. Five invariants are proposed; their testability and the reference Azure build need to be checked against your own implementation.",
+   "status": "guidance",
+   "recommended_action": "evaluate",
+   "services": [
+    "Microsoft Foundry",
+    "Azure"
+   ],
+   "pillars": [
+    "operations",
+    "security"
    ]
   },
   {

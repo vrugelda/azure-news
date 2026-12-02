@@ -3814,5 +3814,104 @@
   "architecture_relevance": 1,
   "reason": "A regional availability expansion for Azure File Sync with no change to design or capabilities.",
   "assessed_at": "2026-12-01T02:03:14.530947+00:00"
+ },
+ "updates-bb634582761e": {
+  "hash": "974d6716738e67cd57ee389fdb5a8c7ecc399078",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 2,
+  "reason": "A new in-country region for an existing managed database service is a regional expansion with limited design consequence beyond placement options.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-60fb7b77dc1a": {
+  "hash": "78969da6ecb4668fc892e39e7e43f43e1570f472",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 5,
+  "architecture_relevance": 5,
+  "reason": "A detailed reference architecture for enterprise GitHub governance and agentic development with concrete control boundaries, identity federation and gating decisions that reshape delivery pipeline design.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-e8a47f602485": {
+  "hash": "2d0de2722d5f9ec22506b25226a02b582a7cf375",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 4,
+  "architecture_relevance": 5,
+  "reason": "A detailed reference design for agentic workflows in a regulated trade-finance setting, with deterministic workflow control, permission-based autonomy and human-held signing keys that shape the architecture.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-31c536ed2562": {
+  "hash": "fffbd08803f617dab429b15796c2f681ee1fe3e6",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 4,
+  "architecture_relevance": 5,
+  "reason": "A reusable event-driven pattern for mailbox processing that addresses Graph throttling, buffering and notification versus retrieval separation, shaping the ingestion design.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-7addce98ee2d": {
+  "hash": "933f5a51f57fff282c79e640dd8f25b47bd342e3",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 4,
+  "reason": "A governed multi-agent campaign design with strong versioned-approval invariants, but it is a retail-media scenario largely demonstrated on synthetic data.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-170a24ed6faa": {
+  "hash": "fa7d04fa5d21eca3431760da65265067d0921538",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 4,
+  "architecture_relevance": 4,
+  "reason": "A worked governance pattern splitting compliance requirements into enforce, detect, judge and decide classes with Azure Policy mapping, giving a usable method for sizing the agent layer.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-ce9966427ebc": {
+  "hash": "c0405538cf574d8e628971bf5b60aab588d9accd",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 4,
+  "reason": "A lab-based validation walkthrough for Azure Local split-region placement and private connectivity, useful for design but built on a nested lab and a specific release.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-8faaa4269a29": {
+  "hash": "cc402d2247dfcfd9c45f9b6974fcc36d83c5b854",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 3,
+  "reason": "A domain-specific agent design for reinsurance underwriting, mostly a single industry scenario with some reusable oversight patterns.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-f890acd8539b": {
+  "hash": "51433f2480d9e1619cdece32fb155a6d3109869c",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 4,
+  "architecture_relevance": 5,
+  "reason": "A reusable pattern for agents crossing commercial trust boundaries, separating an deterministic exchange gateway from internal analysis and human negotiation, which changes how external agent interfaces should be designed.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-f23c662bdb33": {
+  "hash": "10904cf784af3b69981fea34a7fa07a726e30f87",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 4,
+  "reason": "A governed agent-assisted bid compliance demonstrator with useful gating and decision-register ideas, but it is a single defense-sector scenario built on simulated data.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
+ },
+ "architecture-b46d836f96f9": {
+  "hash": "d1b889f7f733917d3886c8f71da32a2a63a46c90",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 4,
+  "architecture_relevance": 5,
+  "reason": "Proposes a reusable contract-driven composition that keeps business rules, approvals, history and evaluation independent of the agent, which materially changes how agent-based processes should be structured.",
+  "assessed_at": "2026-12-02T02:30:25.329862+00:00"
  }
 }
