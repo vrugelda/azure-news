@@ -3949,5 +3949,32 @@
   "architecture_relevance": 1,
   "reason": "An event recap and promotion for Ignite 2026 whose text contains no concrete design guidance.",
   "assessed_at": "2026-12-04T07:56:00.098997+00:00"
+ },
+ "updates-91765995ec13": {
+  "hash": "a85f4252286a4ec798e891e81929e0d589131dcd",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 4,
+  "architecture_relevance": 3,
+  "reason": "Generally available platform-wide TLS hardening in two widely used compute services, with automatic negotiation for compatible clients, affects security posture but not the overall design.",
+  "assessed_at": "2026-12-08T01:59:53.953400+00:00"
+ },
+ "updates-89dbe524eec2": {
+  "hash": "8d54c37b8c1f1fd4e131fccb4378005542b17681",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 2,
+  "architecture_relevance": 1,
+  "reason": "A minor support-workflow feature in preview and limited to global public regions, with little effect on system design.",
+  "assessed_at": "2026-12-08T01:59:53.953400+00:00"
+ },
+ "updates-dd9a81c36ff4": {
+  "hash": "2c2304aed697a5464ffbb4bbdb21623c63e10fbd",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 2,
+  "architecture_relevance": 2,
+  "reason": "Tooling support adding Terraform resource coverage for HorizonDB, which is useful for infrastructure-as-code operations but does not change design.",
+  "assessed_at": "2026-12-08T01:59:53.953400+00:00"
  }
 }

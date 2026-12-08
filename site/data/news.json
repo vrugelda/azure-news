@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-07T08:11:42.966051+00:00",
+ "updated_at": "2026-12-08T01:59:53.953400+00:00",
  "items": [
+  {
+   "id": "updates-91765995ec13",
+   "source": "updates",
+   "source_name": "Azure Updates",
+   "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+   "link": "https://azure.microsoft.com/updates?id=582748",
+   "published": "2026-12-07T18:20:41+00:00",
+   "categories": [
+    "Launched",
+    "Compute",
+    "Mobile",
+    "Web",
+    "Containers",
+    "Internet of Things",
+    "App Service",
+    "Azure Functions",
+    "Feature",
+    "Post Quantum Crypto"
+   ],
+   "tier": "detail",
+   "importance": 4,
+   "architecture_relevance": 3,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Post-quantum TLS key exchange generally available for App Service and Functions",
+   "summary": "Azure App Service and Azure Functions now negotiate the hybrid X25519MLKEM768 key exchange with compatible TLS 1.3 clients, combining X25519 with ML-KEM-768. The change is automatic for those clients in public Azure.",
+   "architecture_impact": "Architects should confirm which callers and clients in their estate support TLS 1.3 and this hybrid key exchange, and check the source for any client-compatibility or handshake-cost details the feed text does not give. No topology change is required, but it is a security baseline item to note for workloads with long-lived confidentiality requirements.",
+   "status": "ga",
+   "recommended_action": "be-aware",
+   "services": [
+    "Azure App Service",
+    "Azure Functions"
+   ],
+   "pillars": [
+    "security"
+   ]
+  },
   {
    "id": "updates-ddfc2ffe5730",
    "source": "updates",
