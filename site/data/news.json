@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-12-08T18:26:36.418466+00:00",
+ "updated_at": "2026-12-09T11:22:37.549965+00:00",
  "items": [
+  {
+   "id": "updates-943639536415",
+   "source": "updates",
+   "source_name": "Azure Updates",
+   "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+   "link": "https://azure.microsoft.com/updates?id=582662",
+   "published": "2026-12-08T18:30:10+00:00",
+   "categories": [
+    "Launched",
+    "Regions & Datacenters",
+    "Feature"
+   ],
+   "tier": "detail",
+   "importance": 4,
+   "architecture_relevance": 3,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Azure cloud region opens in Taiwan (Taiwan North)",
+   "summary": "Microsoft has made a new Azure cloud region in Taiwan generally available, named Taiwan North. It gives Taiwanese customers local infrastructure for data residency and lower latency.",
+   "architecture_impact": "Architects serving Taiwanese workloads can consider hosting data and workloads in-country, which affects region pairing, disaster recovery placement and service availability in the new region. Confirm service coverage and paired-region details at the source, as the item text is truncated.",
+   "status": "announcement",
+   "recommended_action": "evaluate",
+   "services": [],
+   "pillars": [
+    "reliability",
+    "security"
+   ]
+  },
   {
    "id": "updates-91765995ec13",
    "source": "updates",
