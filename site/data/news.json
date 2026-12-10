@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T11:22:37.549965+00:00",
+ "updated_at": "2026-12-10T03:01:54.597163+00:00",
  "items": [
   {
    "id": "updates-943639536415",
@@ -26,6 +26,30 @@
    "pillars": [
     "reliability",
     "security"
+   ]
+  },
+  {
+   "id": "architecture-881421867b24",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "Path to Production for Agents: A Practical Framework for Scaling AI Agents with Confidence",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/path-to-production-for-agents-a-practical-framework-for-scaling/ba-p/4578678",
+   "published": "2026-12-08T17:08:39+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 4,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Six-pillar framework for moving AI agents from pilot to production",
+   "summary": "The guidance addresses organisations whose agent pilots stall before production, and proposes six pillars: an AI Center of Excellence, AI governance, AI landing zones, AI security and trust, AgentOps, and solution optimisation. It presents these as an operating model supported by reusable building blocks for agent frameworks, governed tool calling, grounded retrieval and multimodal patterns.",
+   "architecture_impact": "Architects should treat each agent as a governed identity with least-privilege access and build agents on a standard landing zone with infrastructure as code and private connectivity. Release governance, evaluation gates and rollback paths for models and prompts should be designed in from the start. The article gives no concrete Azure service configurations, so the specific designs need checking against the linked series.",
+   "status": "guidance",
+   "recommended_action": "evaluate",
+   "services": [],
+   "pillars": [
+    "operations",
+    "security",
+    "reliability"
    ]
   },
   {
