@@ -3978,13 +3978,13 @@
   "assessed_at": "2026-12-08T01:59:53.953400+00:00"
  },
  "architecture-74a06a942f8e": {
-  "hash": "df9c965136f64a69ce4383c1f78529396eca4f8a",
+  "hash": "b0d5fbc0a102de7f6d566469aa0c0b12602c370d",
   "by": "claude-haiku-5-5:d3fe2398a7",
   "kept": false,
   "importance": 3,
   "architecture_relevance": 2,
-  "reason": "It is a truncated business and operating framework for measuring AI agent value after deployment, with little concrete design content in the visible text, so it falls short of importance 4.",
-  "assessed_at": "2026-12-08T18:26:36.418466+00:00"
+  "reason": "A business value-realization and operating framework for AI agents, mostly about adoption, measurement and accountability with little Azure design content.",
+  "assessed_at": "2026-12-12T09:34:59.548196+00:00"
  },
  "updates-943639536415": {
   "hash": "00474bae0144cfcadf9bc79739fbd05887a32004",
@@ -4021,5 +4021,14 @@
   "architecture_relevance": 2,
   "reason": "This is an Ignite recap that names several storage announcements (Turbo tier, Blob over RDMA, Elastic SAN Next Generation) but gives no design detail, so each item would need checking at its own source.",
   "assessed_at": "2026-12-10T22:44:55.053551+00:00"
+ },
+ "architecture-24828d17df73": {
+  "hash": "527af9e908036a9d8af20694c8879921cba9bb7d",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 5,
+  "architecture_relevance": 5,
+  "reason": "A reusable pattern for multi-region Azure landing zones that replaces the fixed primary and DR pair with governed regional options, with concrete decisions on Platform Services profiles, ExpressRoute circuits and workload placement.",
+  "assessed_at": "2026-12-12T09:34:59.548196+00:00"
  }
 }

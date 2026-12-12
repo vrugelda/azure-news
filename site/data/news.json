@@ -1,6 +1,34 @@
 {
- "updated_at": "2026-12-11T15:06:29.847898+00:00",
+ "updated_at": "2026-12-12T09:34:59.548196+00:00",
  "items": [
+  {
+   "id": "architecture-24828d17df73",
+   "source": "architecture",
+   "source_name": "Azure Architecture Blog",
+   "title": "Design an Adaptable Multi-Region Azure Platform",
+   "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372",
+   "published": "2026-12-11T16:55:00+00:00",
+   "categories": [],
+   "tier": "major",
+   "importance": 5,
+   "architecture_relevance": 5,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Adopt governed regional options in Azure landing zones instead of a fixed region pair",
+   "summary": "Organizations that run a fixed primary and DR region pair can extend one governed landing-zone foundation so that additional regions become qualified options. Each region gets only the platform capabilities its workloads need, and workloads opt in to regions selectively without migrating.",
+   "architecture_impact": "Architects can reuse existing policy, identity, automation and operating model for new regions and choose a minimal Platform Services profile per region rather than mirroring a full hub footprint. Connectivity should reuse existing ExpressRoute paths and add circuits only where reachability or resiliency requirements justify them. Specific profile names, limits and costs need checking at the source.",
+   "status": "guidance",
+   "recommended_action": "adopt",
+   "services": [
+    "Azure Virtual Network",
+    "ExpressRoute",
+    "Azure Policy"
+   ],
+   "pillars": [
+    "reliability",
+    "operations",
+    "cost"
+   ]
+  },
   {
    "id": "updates-943639536415",
    "source": "updates",
