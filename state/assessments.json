@@ -4084,5 +4084,23 @@
   "architecture_relevance": 3,
   "reason": "This is a notable public preview of change data capture for elastic clusters, relevant when designing incremental data flows, but it is preview-only and narrow in scope.",
   "assessed_at": "2026-12-17T22:05:28.822736+00:00"
+ },
+ "blog-7a7016bf9612": {
+  "hash": "f84c5d8d4d809a3c115d3f82ab212454f50b6139",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 2,
+  "architecture_relevance": 1,
+  "reason": "The text is a short promotional overview of AI datacenter engineering with no customer-facing design decisions or guidance.",
+  "assessed_at": "2026-12-18T05:23:33.742283+00:00"
+ },
+ "blog-df8e0eba764a": {
+  "hash": "ee04ed1b1bc1c6afe48fe0478dd7f8da8289b69c",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 3,
+  "architecture_relevance": 3,
+  "reason": "It touches on sovereignty controls and confidential computing across Microsoft Sovereign Cloud and Intel silicon, which is worth knowing, but the text is high-level and gives no concrete, reusable design guidance or availability details.",
+  "assessed_at": "2026-12-18T05:23:33.742283+00:00"
  }
 }
