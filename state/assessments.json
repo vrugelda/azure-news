@@ -4102,5 +4102,14 @@
   "architecture_relevance": 3,
   "reason": "It touches on sovereignty controls and confidential computing across Microsoft Sovereign Cloud and Intel silicon, which is worth knowing, but the text is high-level and gives no concrete, reusable design guidance or availability details.",
   "assessed_at": "2026-12-18T05:23:33.742283+00:00"
+ },
+ "updates-7d495610c115": {
+  "hash": "2d72e7e5c3ea2780489e6f137b46951f6c92a81a",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": true,
+  "importance": 4,
+  "architecture_relevance": 4,
+  "reason": "A generally available capability in Azure Databricks that gives serverless compute private connectivity into customer VNets is a real new networking option, though the text is truncated and the details need checking at the source.",
+  "assessed_at": "2026-12-18T21:59:20.644971+00:00"
  }
 }

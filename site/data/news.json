@@ -1,6 +1,38 @@
 {
- "updated_at": "2026-12-18T12:45:44.620298+00:00",
+ "updated_at": "2026-12-18T21:59:20.644971+00:00",
  "items": [
+  {
+   "id": "updates-7d495610c115",
+   "source": "updates",
+   "source_name": "Azure Updates",
+   "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+   "link": "https://azure.microsoft.com/updates?id=583590",
+   "published": "2026-12-18T18:22:05+00:00",
+   "categories": [
+    "Launched",
+    "AI + machine learning",
+    "Analytics",
+    "Azure Databricks",
+    "Feature"
+   ],
+   "tier": "major",
+   "importance": 4,
+   "architecture_relevance": 4,
+   "summarised_by": "claude-haiku-5-5",
+   "headline": "Azure Databricks private network gateway for serverless compute is generally available",
+   "summary": "The private network gateway for Azure Databricks is now generally available. It lets Azure Databricks serverless compute reach resources in a customer's virtual network, and networks connected to it, through a single managed gateway.",
+   "architecture_impact": "Architects designing Databricks serverless workloads can now route private access to VNet-hosted data sources through a managed gateway instead of relying on other connectivity arrangements. Confirm the supported configuration, cost and any limits at the source, as the item text is truncated.",
+   "status": "ga",
+   "recommended_action": "evaluate",
+   "services": [
+    "Azure Databricks",
+    "Azure Virtual Network"
+   ],
+   "pillars": [
+    "security",
+    "operations"
+   ]
+  },
   {
    "id": "architecture-24828d17df73",
    "source": "architecture",
