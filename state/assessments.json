@@ -4138,5 +4138,14 @@
   "architecture_relevance": 3,
   "reason": "This is a Node.js driver update adding native vector parameter and column support, which is SDK tooling with limited platform-wide impact and only modest design consequence for Node.js data access.",
   "assessed_at": "2026-12-22T00:35:54.520614+00:00"
+ },
+ "blog-977cf1fd365a": {
+  "hash": "565bfc35619095f74fa8fa6a773dd92b629a175e",
+  "by": "claude-haiku-5-5:d3fe2398a7",
+  "kept": false,
+  "importance": 2,
+  "architecture_relevance": 2,
+  "reason": "The item announces a model in private preview for a select group of customers, with no design detail, pricing or capability specifics in the text, so it is a catalogue addition with little architectural consequence.",
+  "assessed_at": "2026-12-23T06:00:17.285778+00:00"
  }
 }
